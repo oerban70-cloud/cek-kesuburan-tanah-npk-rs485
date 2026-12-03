@@ -5,7 +5,7 @@ tanahnya kekurangan hara. Alat ini menusukkan sensor NPK ke tanah lalu
 membaca kadar tiga hara sekaligus — nitrogen (N), fosfor (P), dan kalium
 (K) — dalam miligram per kilogram (mg/kg), lalu menampilkannya di LCD.
 
-> 🎥 **Video demo (YouTube Shorts):** link menyusul setelah upload
+> 🎥 **Video demo (YouTube Shorts):** https://youtube.com/shorts/57i0wfabMcI
 
 ## Angka yang dipakai alat ini
 
